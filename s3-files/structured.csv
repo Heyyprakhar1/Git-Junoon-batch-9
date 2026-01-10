@@ -1,0 +1,365 @@
+Skip to content
+Navigation Menu
+logpai
+loghub
+
+Type / to search
+Code
+Issues
+2
+Pull requests
+Discussions
+Actions
+Wiki
+Security
+Insights
+loghub/Linux
+/Linux_2k.log_structured.csv
+Go to file
+t
+zhujiem
+zhujiem
+Add log templates
+374038f
+ · 
+2 years ago
+loghub/Linux
+/Linux_2k.log_structured.csv
+
+Preview
+
+Code
+
+Blame
+2001 lines (2001 loc) · 320 KB
+Search this file
+LineId	Month	Date	Time	Level	Component	PID	Content	EventId	EventTemplate
+1	Jun	14	15:16:01	combo	sshd(pam_unix)	19939	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+2	Jun	14	15:16:02	combo	sshd(pam_unix)	19937	check pass; user unknown	E27	check pass; user unknown
+3	Jun	14	15:16:02	combo	sshd(pam_unix)	19937	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+4	Jun	15	02:04:59	combo	sshd(pam_unix)	20882	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+5	Jun	15	02:04:59	combo	sshd(pam_unix)	20884	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+6	Jun	15	02:04:59	combo	sshd(pam_unix)	20883	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+7	Jun	15	02:04:59	combo	sshd(pam_unix)	20885	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+8	Jun	15	02:04:59	combo	sshd(pam_unix)	20886	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+9	Jun	15	02:04:59	combo	sshd(pam_unix)	20892	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+10	Jun	15	02:04:59	combo	sshd(pam_unix)	20893	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+11	Jun	15	02:04:59	combo	sshd(pam_unix)	20896	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+12	Jun	15	02:04:59	combo	sshd(pam_unix)	20897	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+13	Jun	15	02:04:59	combo	sshd(pam_unix)	20898	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+14	Jun	15	04:06:18	combo	su(pam_unix)	21416	session opened for user cyrus by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+15	Jun	15	04:06:19	combo	su(pam_unix)	21416	session closed for user cyrus	E101	session closed for user <*>
+16	Jun	15	04:06:20	combo	logrotate		ALERT exited abnormally with [1]	E8	ALERT exited abnormally with [1]
+17	Jun	15	04:12:42	combo	su(pam_unix)	22644	session opened for user news by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+18	Jun	15	04:12:43	combo	su(pam_unix)	22644	session closed for user news	E101	session closed for user <*>
+19	Jun	15	12:12:34	combo	sshd(pam_unix)	23397	check pass; user unknown	E27	check pass; user unknown
+20	Jun	15	12:12:34	combo	sshd(pam_unix)	23397	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+21	Jun	15	12:12:34	combo	sshd(pam_unix)	23395	check pass; user unknown	E27	check pass; user unknown
+22	Jun	15	12:12:34	combo	sshd(pam_unix)	23395	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+23	Jun	15	12:12:34	combo	sshd(pam_unix)	23404	check pass; user unknown	E27	check pass; user unknown
+24	Jun	15	12:12:34	combo	sshd(pam_unix)	23404	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+25	Jun	15	12:12:34	combo	sshd(pam_unix)	23399	check pass; user unknown	E27	check pass; user unknown
+26	Jun	15	12:12:34	combo	sshd(pam_unix)	23399	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+27	Jun	15	12:12:34	combo	sshd(pam_unix)	23406	check pass; user unknown	E27	check pass; user unknown
+28	Jun	15	12:12:34	combo	sshd(pam_unix)	23406	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+29	Jun	15	12:12:34	combo	sshd(pam_unix)	23396	check pass; user unknown	E27	check pass; user unknown
+30	Jun	15	12:12:34	combo	sshd(pam_unix)	23394	check pass; user unknown	E27	check pass; user unknown
+31	Jun	15	12:12:34	combo	sshd(pam_unix)	23407	check pass; user unknown	E27	check pass; user unknown
+32	Jun	15	12:12:34	combo	sshd(pam_unix)	23394	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+33	Jun	15	12:12:34	combo	sshd(pam_unix)	23403	check pass; user unknown	E27	check pass; user unknown
+34	Jun	15	12:12:34	combo	sshd(pam_unix)	23396	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+35	Jun	15	12:12:34	combo	sshd(pam_unix)	23407	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+36	Jun	15	12:12:34	combo	sshd(pam_unix)	23403	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+37	Jun	15	12:12:34	combo	sshd(pam_unix)	23412	check pass; user unknown	E27	check pass; user unknown
+38	Jun	15	12:12:34	combo	sshd(pam_unix)	23412	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+39	Jun	15	12:13:19	combo	sshd(pam_unix)	23414	check pass; user unknown	E27	check pass; user unknown
+40	Jun	15	12:13:19	combo	sshd(pam_unix)	23414	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+41	Jun	15	12:13:20	combo	sshd(pam_unix)	23416	check pass; user unknown	E27	check pass; user unknown
+42	Jun	15	12:13:20	combo	sshd(pam_unix)	23416	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+43	Jun	15	14:53:32	combo	sshd(pam_unix)	23661	check pass; user unknown	E27	check pass; user unknown
+44	Jun	15	14:53:32	combo	sshd(pam_unix)	23661	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+45	Jun	15	14:53:32	combo	sshd(pam_unix)	23663	check pass; user unknown	E27	check pass; user unknown
+46	Jun	15	14:53:32	combo	sshd(pam_unix)	23663	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+47	Jun	15	14:53:32	combo	sshd(pam_unix)	23664	check pass; user unknown	E27	check pass; user unknown
+48	Jun	15	14:53:32	combo	sshd(pam_unix)	23664	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+49	Jun	15	14:53:33	combo	sshd(pam_unix)	23665	check pass; user unknown	E27	check pass; user unknown
+50	Jun	15	14:53:33	combo	sshd(pam_unix)	23665	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+51	Jun	15	14:53:34	combo	sshd(pam_unix)	23669	check pass; user unknown	E27	check pass; user unknown
+52	Jun	15	14:53:34	combo	sshd(pam_unix)	23669	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+53	Jun	15	14:53:35	combo	sshd(pam_unix)	23671	check pass; user unknown	E27	check pass; user unknown
+54	Jun	15	14:53:35	combo	sshd(pam_unix)	23671	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+55	Jun	15	14:53:35	combo	sshd(pam_unix)	23673	check pass; user unknown	E27	check pass; user unknown
+56	Jun	15	14:53:35	combo	sshd(pam_unix)	23673	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+57	Jun	15	14:53:35	combo	sshd(pam_unix)	23674	check pass; user unknown	E27	check pass; user unknown
+58	Jun	15	14:53:35	combo	sshd(pam_unix)	23674	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+59	Jun	15	14:53:36	combo	sshd(pam_unix)	23678	check pass; user unknown	E27	check pass; user unknown
+60	Jun	15	14:53:36	combo	sshd(pam_unix)	23678	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+61	Jun	15	14:53:36	combo	sshd(pam_unix)	23677	check pass; user unknown	E27	check pass; user unknown
+62	Jun	15	14:53:36	combo	sshd(pam_unix)	23677	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=061092085098.ctinets.com	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+63	Jun	15	20:05:31	combo	sshd(pam_unix)	24138	check pass; user unknown	E27	check pass; user unknown
+64	Jun	15	20:05:31	combo	sshd(pam_unix)	24138	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=d211-116-254-214.rev.krline.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+65	Jun	15	20:05:31	combo	sshd(pam_unix)	24137	check pass; user unknown	E27	check pass; user unknown
+66	Jun	15	20:05:31	combo	sshd(pam_unix)	24137	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=d211-116-254-214.rev.krline.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+67	Jun	15	20:05:31	combo	sshd(pam_unix)	24141	check pass; user unknown	E27	check pass; user unknown
+68	Jun	15	20:05:31	combo	sshd(pam_unix)	24141	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=d211-116-254-214.rev.krline.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+69	Jun	15	20:05:31	combo	sshd(pam_unix)	24140	check pass; user unknown	E27	check pass; user unknown
+70	Jun	15	20:05:31	combo	sshd(pam_unix)	24140	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=d211-116-254-214.rev.krline.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+71	Jun	15	20:05:31	combo	sshd(pam_unix)	24139	check pass; user unknown	E27	check pass; user unknown
+72	Jun	15	20:05:31	combo	sshd(pam_unix)	24139	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=d211-116-254-214.rev.krline.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+73	Jun	16	04:10:22	combo	su(pam_unix)	25178	session opened for user cyrus by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+74	Jun	16	04:10:23	combo	su(pam_unix)	25178	session closed for user cyrus	E101	session closed for user <*>
+75	Jun	16	04:10:24	combo	logrotate		ALERT exited abnormally with [1]	E8	ALERT exited abnormally with [1]
+76	Jun	16	04:16:17	combo	su(pam_unix)	25548	session opened for user news by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+77	Jun	16	04:16:18	combo	su(pam_unix)	25548	session closed for user news	E101	session closed for user <*>
+78	Jun	17	04:03:33	combo	su(pam_unix)	27953	session opened for user cyrus by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+79	Jun	17	04:03:34	combo	su(pam_unix)	27953	session closed for user cyrus	E101	session closed for user <*>
+80	Jun	17	04:03:36	combo	logrotate		ALERT exited abnormally with [1]	E8	ALERT exited abnormally with [1]
+81	Jun	17	04:09:43	combo	su(pam_unix)	29190	session opened for user news by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+82	Jun	17	04:09:45	combo	su(pam_unix)	29190	session closed for user news	E101	session closed for user <*>
+83	Jun	17	07:07:00	combo	ftpd	29504	connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:00 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+84	Jun	17	07:07:00	combo	ftpd	29508	connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:00 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+85	Jun	17	07:07:00	combo	ftpd	29507	connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:00 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+86	Jun	17	07:07:00	combo	ftpd	29505	connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:00 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+87	Jun	17	07:07:00	combo	ftpd	29506	connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:00 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+88	Jun	17	07:07:00	combo	ftpd	29509	connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:00 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+89	Jun	17	07:07:02	combo	ftpd	29510	connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:02 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+90	Jun	17	07:07:04	combo	ftpd	29511	connection from 24.54.76.216 (24-54-76-216.bflony.adelphia.net) at Fri Jun 17 07:07:04 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+91	Jun	17	19:43:13	combo	sshd(pam_unix)	30565	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=211.46.224.253 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+92	Jun	17	20:29:26	combo	sshd(pam_unix)	30631	session opened for user test by (uid=509)	E102	session opened for user <*> by (uid=<*>)
+93	Jun	17	20:34:57	combo	sshd(pam_unix)	30631	session closed for user test	E101	session closed for user <*>
+94	Jun	17	20:55:06	combo	ftpd	30755	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Fri Jun 17 20:55:06 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+95	Jun	17	20:55:06	combo	ftpd	30754	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Fri Jun 17 20:55:06 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+96	Jun	17	20:55:06	combo	ftpd	30753	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Fri Jun 17 20:55:06 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+97	Jun	17	20:55:06	combo	ftpd	30756	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Fri Jun 17 20:55:06 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+98	Jun	17	20:55:06	combo	ftpd	30757	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Fri Jun 17 20:55:06 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+99	Jun	17	20:55:07	combo	ftpd	30758	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Fri Jun 17 20:55:07 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+100	Jun	17	20:55:07	combo	ftpd	30759	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Fri Jun 17 20:55:07 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+101	Jun	18	01:30:59	combo	sshd(pam_unix)	31201	check pass; user unknown	E27	check pass; user unknown
+102	Jun	18	01:30:59	combo	sshd(pam_unix)	31201	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=adsl-70-242-75-179.dsl.ksc2mo.swbell.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+103	Jun	18	01:30:59	combo	sshd(pam_unix)	31199	check pass; user unknown	E27	check pass; user unknown
+104	Jun	18	01:30:59	combo	sshd(pam_unix)	31199	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=adsl-70-242-75-179.dsl.ksc2mo.swbell.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+105	Jun	18	01:30:59	combo	sshd(pam_unix)	31198	check pass; user unknown	E27	check pass; user unknown
+106	Jun	18	01:30:59	combo	sshd(pam_unix)	31198	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=adsl-70-242-75-179.dsl.ksc2mo.swbell.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+107	Jun	18	01:30:59	combo	sshd(pam_unix)	31202	check pass; user unknown	E27	check pass; user unknown
+108	Jun	18	01:30:59	combo	sshd(pam_unix)	31202	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=adsl-70-242-75-179.dsl.ksc2mo.swbell.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+109	Jun	18	01:30:59	combo	sshd(pam_unix)	31205	check pass; user unknown	E27	check pass; user unknown
+110	Jun	18	01:30:59	combo	sshd(pam_unix)	31205	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=adsl-70-242-75-179.dsl.ksc2mo.swbell.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+111	Jun	18	01:30:59	combo	sshd(pam_unix)	31200	check pass; user unknown	E27	check pass; user unknown
+112	Jun	18	01:30:59	combo	sshd(pam_unix)	31200	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=adsl-70-242-75-179.dsl.ksc2mo.swbell.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+113	Jun	18	01:30:59	combo	sshd(pam_unix)	31206	check pass; user unknown	E27	check pass; user unknown
+114	Jun	18	01:30:59	combo	sshd(pam_unix)	31206	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=adsl-70-242-75-179.dsl.ksc2mo.swbell.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+115	Jun	18	01:30:59	combo	sshd(pam_unix)	31204	check pass; user unknown	E27	check pass; user unknown
+116	Jun	18	01:30:59	combo	sshd(pam_unix)	31204	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=adsl-70-242-75-179.dsl.ksc2mo.swbell.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+117	Jun	18	01:30:59	combo	sshd(pam_unix)	31203	check pass; user unknown	E27	check pass; user unknown
+118	Jun	18	01:30:59	combo	sshd(pam_unix)	31203	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=adsl-70-242-75-179.dsl.ksc2mo.swbell.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+119	Jun	18	01:30:59	combo	sshd(pam_unix)	31207	check pass; user unknown	E27	check pass; user unknown
+120	Jun	18	01:30:59	combo	sshd(pam_unix)	31207	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=adsl-70-242-75-179.dsl.ksc2mo.swbell.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+121	Jun	18	02:08:10	combo	ftpd	31272	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:10 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+122	Jun	18	02:08:10	combo	ftpd	31273	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:10 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+123	Jun	18	02:08:10	combo	ftpd	31274	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:10 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+124	Jun	18	02:08:10	combo	ftpd	31275	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:10 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+125	Jun	18	02:08:10	combo	ftpd	31276	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:10 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+126	Jun	18	02:08:10	combo	ftpd	31277	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:10 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+127	Jun	18	02:08:10	combo	ftpd	31278	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:10 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+128	Jun	18	02:08:11	combo	ftpd	31279	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:11 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+129	Jun	18	02:08:11	combo	ftpd	31280	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:11 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+130	Jun	18	02:08:11	combo	ftpd	31281	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:11 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+131	Jun	18	02:08:11	combo	ftpd	31282	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:11 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+132	Jun	18	02:08:11	combo	ftpd	31283	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:11 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+133	Jun	18	02:08:12	combo	ftpd	31284	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:12 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+134	Jun	18	02:08:12	combo	ftpd	31285	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:12 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+135	Jun	18	02:08:12	combo	ftpd	31286	connection from 82.252.162.81 (lns-vlq-45-tou-82-252-162-81.adsl.proxad.net) at Sat Jun 18 02:08:12 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+136	Jun	18	02:23:10	combo	ftpd	31277	User unknown timed out after 900 seconds at Sat Jun 18 02:23:10 2005	E112	User unknown timed out after <*> seconds at <*>:<*>:<*> <*>
+137	Jun	18	04:07:05	combo	su(pam_unix)	31791	session opened for user cyrus by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+138	Jun	18	04:07:06	combo	su(pam_unix)	31791	session closed for user cyrus	E101	session closed for user <*>
+139	Jun	18	04:07:06	combo	logrotate		ALERT exited abnormally with [1]	E8	ALERT exited abnormally with [1]
+140	Jun	18	04:12:42	combo	su(pam_unix)	32164	session opened for user news by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+141	Jun	18	04:12:43	combo	su(pam_unix)	32164	session closed for user news	E101	session closed for user <*>
+142	Jun	19	04:08:55	combo	su(pam_unix)	2192	session opened for user cyrus by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+143	Jun	19	04:08:55	combo	su(pam_unix)	2192	session closed for user cyrus	E101	session closed for user <*>
+144	Jun	19	04:08:57	combo	cups		cupsd shutdown succeeded	E37	cupsd shutdown succeeded
+145	Jun	19	04:09:02	combo	cups		cupsd startup succeeded	E38	cupsd startup succeeded
+146	Jun	19	04:09:11	combo	syslogd 1.4.1		restart.	E90	restart.
+147	Jun	19	04:09:11	combo	logrotate		ALERT exited abnormally with [1]	E8	ALERT exited abnormally with [1]
+148	Jun	19	04:15:18	combo	su(pam_unix)	3676	session opened for user news by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+149	Jun	19	04:15:18	combo	su(pam_unix)	3676	session closed for user news	E101	session closed for user <*>
+150	Jun	20	03:40:59	combo	ftpd	8829	connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+151	Jun	20	03:40:59	combo	ftpd	8824	connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+152	Jun	20	03:40:59	combo	ftpd	8828	connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+153	Jun	20	03:40:59	combo	ftpd	8822	connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+154	Jun	20	03:40:59	combo	ftpd	8833	connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+155	Jun	20	03:40:59	combo	ftpd	8827	connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+156	Jun	20	03:40:59	combo	ftpd	8823	connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+157	Jun	20	03:40:59	combo	ftpd	8825	connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+158	Jun	20	03:40:59	combo	ftpd	8826	connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+159	Jun	20	03:40:59	combo	ftpd	8832	connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+160	Jun	20	03:40:59	combo	ftpd	8830	connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+161	Jun	20	03:40:59	combo	ftpd	8831	connection from 222.33.90.199 () at Mon Jun 20 03:40:59 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+162	Jun	20	04:02:54	combo	su(pam_unix)	9187	session opened for user cyrus by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+163	Jun	20	04:02:54	combo	su(pam_unix)	9187	session closed for user cyrus	E101	session closed for user <*>
+164	Jun	20	04:02:55	combo	logrotate		ALERT exited abnormally with [1]	E8	ALERT exited abnormally with [1]
+165	Jun	20	04:08:37	combo	su(pam_unix)	9558	session opened for user news by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+166	Jun	20	04:08:38	combo	su(pam_unix)	9558	session closed for user news	E101	session closed for user <*>
+167	Jun	20	04:44:39	combo	snmpd	2318	Received SNMP packet(s) from 67.170.148.126	E88	Received SNMP packet(s) from <*>
+168	Jun	20	09:20:05	combo	sshd(pam_unix)	10035	check pass; user unknown	E27	check pass; user unknown
+169	Jun	20	09:20:05	combo	sshd(pam_unix)	10035	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=65.166.159.14	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+170	Jun	20	09:20:05	combo	sshd(pam_unix)	10037	check pass; user unknown	E27	check pass; user unknown
+171	Jun	20	09:20:05	combo	sshd(pam_unix)	10037	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=65.166.159.14	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+172	Jun	20	09:20:05	combo	sshd(pam_unix)	10039	check pass; user unknown	E27	check pass; user unknown
+173	Jun	20	09:20:05	combo	sshd(pam_unix)	10039	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=65.166.159.14	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+174	Jun	20	09:20:06	combo	sshd(pam_unix)	10041	check pass; user unknown	E27	check pass; user unknown
+175	Jun	20	09:20:06	combo	sshd(pam_unix)	10041	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=65.166.159.14	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+176	Jun	20	09:20:07	combo	sshd(pam_unix)	10043	check pass; user unknown	E27	check pass; user unknown
+177	Jun	20	09:20:07	combo	sshd(pam_unix)	10043	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=65.166.159.14	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+178	Jun	20	09:20:07	combo	sshd(pam_unix)	10045	check pass; user unknown	E27	check pass; user unknown
+179	Jun	20	09:20:07	combo	sshd(pam_unix)	10045	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=65.166.159.14	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+180	Jun	20	09:20:07	combo	sshd(pam_unix)	10047	check pass; user unknown	E27	check pass; user unknown
+181	Jun	20	09:20:07	combo	sshd(pam_unix)	10047	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=65.166.159.14	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+182	Jun	20	09:20:07	combo	sshd(pam_unix)	10049	check pass; user unknown	E27	check pass; user unknown
+183	Jun	20	09:20:07	combo	sshd(pam_unix)	10049	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=65.166.159.14	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+184	Jun	20	09:20:08	combo	sshd(pam_unix)	10051	check pass; user unknown	E27	check pass; user unknown
+185	Jun	20	09:20:08	combo	sshd(pam_unix)	10051	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=65.166.159.14	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+186	Jun	20	09:20:08	combo	sshd(pam_unix)	10053	check pass; user unknown	E27	check pass; user unknown
+187	Jun	20	09:20:08	combo	sshd(pam_unix)	10053	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=65.166.159.14	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+188	Jun	21	04:06:57	combo	su(pam_unix)	12098	session opened for user cyrus by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+189	Jun	21	04:06:58	combo	su(pam_unix)	12098	session closed for user cyrus	E101	session closed for user <*>
+190	Jun	21	04:06:59	combo	logrotate		ALERT exited abnormally with [1]	E8	ALERT exited abnormally with [1]
+191	Jun	21	04:13:03	combo	su(pam_unix)	13327	session opened for user news by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+192	Jun	21	04:13:04	combo	su(pam_unix)	13327	session closed for user news	E101	session closed for user <*>
+193	Jun	21	08:56:36	combo	sshd(pam_unix)	14281	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=217.60.212.66 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+194	Jun	21	08:56:36	combo	sshd(pam_unix)	14279	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=217.60.212.66 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+195	Jun	21	08:56:36	combo	sshd(pam_unix)	14282	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=217.60.212.66 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+196	Jun	21	08:56:36	combo	sshd(pam_unix)	14277	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=217.60.212.66 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+197	Jun	21	08:56:36	combo	sshd(pam_unix)	14278	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=217.60.212.66 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+198	Jun	21	08:56:36	combo	sshd(pam_unix)	14280	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=217.60.212.66 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+199	Jun	22	03:17:26	combo	sshd(pam_unix)	16207	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+200	Jun	22	03:17:26	combo	sshd(pam_unix)	16206	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+201	Jun	22	03:17:35	combo	sshd(pam_unix)	16210	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+202	Jun	22	03:17:36	combo	sshd(pam_unix)	16212	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+203	Jun	22	03:17:36	combo	sshd(pam_unix)	16213	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+204	Jun	22	03:17:45	combo	sshd(pam_unix)	16216	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+205	Jun	22	03:17:46	combo	sshd(pam_unix)	16218	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+206	Jun	22	03:17:46	combo	sshd(pam_unix)	16219	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+207	Jun	22	03:17:52	combo	sshd(pam_unix)	16222	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+208	Jun	22	03:17:55	combo	sshd(pam_unix)	16224	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+209	Jun	22	03:17:56	combo	sshd(pam_unix)	16226	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+210	Jun	22	03:17:56	combo	sshd(pam_unix)	16227	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+211	Jun	22	03:18:02	combo	sshd(pam_unix)	16230	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+212	Jun	22	03:18:05	combo	sshd(pam_unix)	16232	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+213	Jun	22	03:18:06	combo	sshd(pam_unix)	16234	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+214	Jun	22	03:18:06	combo	sshd(pam_unix)	16235	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+215	Jun	22	03:18:10	combo	sshd(pam_unix)	16238	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+216	Jun	22	03:18:12	combo	sshd(pam_unix)	16240	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+217	Jun	22	03:18:15	combo	sshd(pam_unix)	16242	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+218	Jun	22	03:18:16	combo	sshd(pam_unix)	16244	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+219	Jun	22	03:18:16	combo	sshd(pam_unix)	16245	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+220	Jun	22	03:18:20	combo	sshd(pam_unix)	16248	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+221	Jun	22	03:18:22	combo	sshd(pam_unix)	16250	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+222	Jun	22	04:05:58	combo	su(pam_unix)	16663	session opened for user cyrus by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+223	Jun	22	04:05:59	combo	su(pam_unix)	16663	session closed for user cyrus	E101	session closed for user <*>
+224	Jun	22	04:06:00	combo	logrotate		ALERT exited abnormally with [1]	E8	ALERT exited abnormally with [1]
+225	Jun	22	04:11:42	combo	su(pam_unix)	17037	session opened for user news by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+226	Jun	22	04:11:42	combo	su(pam_unix)	17037	session closed for user news	E101	session closed for user <*>
+227	Jun	22	04:30:55	combo	sshd(pam_unix)	17129	check pass; user unknown	E27	check pass; user unknown
+228	Jun	22	04:30:55	combo	sshd(pam_unix)	17129	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=ip-216-69-169-168.ip.secureserver.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+229	Jun	22	04:30:55	combo	sshd(pam_unix)	17125	check pass; user unknown	E27	check pass; user unknown
+230	Jun	22	04:30:55	combo	sshd(pam_unix)	17125	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=ip-216-69-169-168.ip.secureserver.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+231	Jun	22	04:30:55	combo	sshd(pam_unix)	17124	check pass; user unknown	E27	check pass; user unknown
+232	Jun	22	04:30:55	combo	sshd(pam_unix)	17124	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=ip-216-69-169-168.ip.secureserver.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+233	Jun	22	04:30:55	combo	sshd(pam_unix)	17123	check pass; user unknown	E27	check pass; user unknown
+234	Jun	22	04:30:55	combo	sshd(pam_unix)	17123	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=ip-216-69-169-168.ip.secureserver.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+235	Jun	22	04:30:55	combo	sshd(pam_unix)	17132	check pass; user unknown	E27	check pass; user unknown
+236	Jun	22	04:30:55	combo	sshd(pam_unix)	17132	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=ip-216-69-169-168.ip.secureserver.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+237	Jun	22	04:30:55	combo	sshd(pam_unix)	17131	check pass; user unknown	E27	check pass; user unknown
+238	Jun	22	04:30:55	combo	sshd(pam_unix)	17131	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=ip-216-69-169-168.ip.secureserver.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+239	Jun	22	04:30:55	combo	sshd(pam_unix)	17135	check pass; user unknown	E27	check pass; user unknown
+240	Jun	22	04:30:55	combo	sshd(pam_unix)	17135	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=ip-216-69-169-168.ip.secureserver.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+241	Jun	22	04:30:55	combo	sshd(pam_unix)	17137	check pass; user unknown	E27	check pass; user unknown
+242	Jun	22	04:30:55	combo	sshd(pam_unix)	17137	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=ip-216-69-169-168.ip.secureserver.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+243	Jun	22	04:30:56	combo	sshd(pam_unix)	17139	check pass; user unknown	E27	check pass; user unknown
+244	Jun	22	04:30:56	combo	sshd(pam_unix)	17139	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=ip-216-69-169-168.ip.secureserver.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+245	Jun	22	04:30:56	combo	sshd(pam_unix)	17140	check pass; user unknown	E27	check pass; user unknown
+246	Jun	22	04:30:56	combo	sshd(pam_unix)	17140	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=ip-216-69-169-168.ip.secureserver.net	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+247	Jun	22	13:16:30	combo	ftpd	17886	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+248	Jun	22	13:16:30	combo	ftpd	17889	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+249	Jun	22	13:16:30	combo	ftpd	17887	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+250	Jun	22	13:16:30	combo	ftpd	17888	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+251	Jun	22	13:16:30	combo	ftpd	17890	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+252	Jun	22	13:16:30	combo	ftpd	17893	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+253	Jun	22	13:16:30	combo	ftpd	17879	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+254	Jun	22	13:16:30	combo	ftpd	17892	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+255	Jun	22	13:16:30	combo	ftpd	17876	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+256	Jun	22	13:16:30	combo	ftpd	17875	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+257	Jun	22	13:16:30	combo	ftpd	17877	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+258	Jun	22	13:16:30	combo	ftpd	17874	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+259	Jun	22	13:16:30	combo	ftpd	17882	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+260	Jun	22	13:16:30	combo	ftpd	17872	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+261	Jun	22	13:16:30	combo	ftpd	17881	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+262	Jun	22	13:16:30	combo	ftpd	17878	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+263	Jun	22	13:16:31	combo	ftpd	17873	connection from 210.245.165.136 () at Wed Jun 22 13:16:30 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+264	Jun	22	13:16:31	combo	ftpd	17885	connection from 210.245.165.136 () at Wed Jun 22 13:16:31 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+265	Jun	22	13:16:31	combo	ftpd	17884	connection from 210.245.165.136 () at Wed Jun 22 13:16:31 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+266	Jun	22	13:16:31	combo	ftpd	17880	connection from 210.245.165.136 () at Wed Jun 22 13:16:31 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+267	Jun	22	13:16:31	combo	ftpd	17883	connection from 210.245.165.136 () at Wed Jun 22 13:16:31 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+268	Jun	22	13:16:31	combo	ftpd	17891	connection from 210.245.165.136 () at Wed Jun 22 13:16:31 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+269	Jun	22	13:16:32	combo	ftpd	17894	connection from 210.245.165.136 () at Wed Jun 22 13:16:32 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+270	Jun	23	01:41:29	combo	sshd(pam_unix)	18969	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=209.152.168.249 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+271	Jun	23	01:41:29	combo	sshd(pam_unix)	18971	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=209.152.168.249 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+272	Jun	23	01:41:29	combo	sshd(pam_unix)	18973	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=209.152.168.249 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+273	Jun	23	01:41:29	combo	sshd(pam_unix)	18975	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=209.152.168.249 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+274	Jun	23	01:41:29	combo	sshd(pam_unix)	18977	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=209.152.168.249 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+275	Jun	23	01:41:30	combo	sshd(pam_unix)	18983	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=209.152.168.249 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+276	Jun	23	01:41:30	combo	sshd(pam_unix)	18982	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=209.152.168.249 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+277	Jun	23	01:41:30	combo	sshd(pam_unix)	18981	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=209.152.168.249 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+278	Jun	23	01:41:30	combo	sshd(pam_unix)	18976	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=209.152.168.249 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+279	Jun	23	01:41:32	combo	sshd(pam_unix)	18967	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=209.152.168.249 user=guest	E17	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=guest
+280	Jun	23	02:55:14	combo	sshd(pam_unix)	19085	check pass; user unknown	E27	check pass; user unknown
+281	Jun	23	02:55:14	combo	sshd(pam_unix)	19085	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=200.60.37.201	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+282	Jun	23	04:05:28	combo	su(pam_unix)	19534	session opened for user cyrus by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+283	Jun	23	04:05:29	combo	su(pam_unix)	19534	session closed for user cyrus	E101	session closed for user <*>
+284	Jun	23	04:05:30	combo	logrotate		ALERT exited abnormally with [1]	E8	ALERT exited abnormally with [1]
+285	Jun	23	04:13:08	combo	su(pam_unix)	24180	session opened for user news by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+286	Jun	23	04:13:09	combo	su(pam_unix)	24180	session closed for user news	E101	session closed for user <*>
+287	Jun	23	23:30:03	combo	sshd(pam_unix)	26189	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.22.3.51 user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+288	Jun	23	23:30:03	combo	sshd(pam_unix)	26188	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.22.3.51 user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+289	Jun	23	23:30:04	combo	sshd(pam_unix)	26193	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.22.3.51 user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+290	Jun	23	23:30:04	combo	sshd(pam_unix)	26182	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.22.3.51 user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+291	Jun	23	23:30:04	combo	sshd(pam_unix)	26183	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.22.3.51 user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+292	Jun	23	23:30:04	combo	sshd(pam_unix)	26184	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.22.3.51 user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+293	Jun	23	23:30:05	combo	sshd(pam_unix)	26197	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.22.3.51 user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+294	Jun	23	23:30:05	combo	sshd(pam_unix)	26198	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.22.3.51 user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+295	Jun	23	23:30:05	combo	sshd(pam_unix)	26190	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.22.3.51 user=root	E18	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*> user=root
+296	Jun	24	04:05:34	combo	su(pam_unix)	26938	session opened for user cyrus by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+297	Jun	24	04:05:35	combo	su(pam_unix)	26938	session closed for user cyrus	E101	session closed for user <*>
+298	Jun	24	04:05:35	combo	logrotate		ALERT exited abnormally with [1]	E8	ALERT exited abnormally with [1]
+299	Jun	24	04:11:12	combo	su(pam_unix)	27311	session opened for user news by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+300	Jun	24	04:11:12	combo	su(pam_unix)	27311	session closed for user news	E101	session closed for user <*>
+301	Jun	24	18:55:11	combo	ftpd	28568	connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+302	Jun	24	18:55:11	combo	ftpd	28566	connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+303	Jun	24	18:55:11	combo	ftpd	28562	connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+304	Jun	24	18:55:11	combo	ftpd	28563	connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+305	Jun	24	18:55:11	combo	ftpd	28565	connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+306	Jun	24	18:55:11	combo	ftpd	28564	connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+307	Jun	24	18:55:11	combo	ftpd	28567	connection from 218.69.108.57 () at Fri Jun 24 18:55:11 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+308	Jun	24	18:55:18	combo	ftpd	28570	connection from 218.69.108.57 () at Fri Jun 24 18:55:18 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+309	Jun	24	18:55:18	combo	ftpd	28571	connection from 218.69.108.57 () at Fri Jun 24 18:55:18 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+310	Jun	24	18:55:18	combo	ftpd	28569	connection from 218.69.108.57 () at Fri Jun 24 18:55:18 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+311	Jun	24	18:55:18	combo	ftpd	28572	connection from 218.69.108.57 () at Fri Jun 24 18:55:18 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+312	Jun	24	18:55:18	combo	ftpd	28574	connection from 218.69.108.57 () at Fri Jun 24 18:55:18 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+313	Jun	24	18:55:18	combo	ftpd	28573	connection from 218.69.108.57 () at Fri Jun 24 18:55:18 2005	E29	connection from <*> (<*>) at <*>:<*>:<*>
+314	Jun	25	04:04:25	combo	su(pam_unix)	29690	session opened for user cyrus by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+315	Jun	25	04:04:25	combo	su(pam_unix)	29690	session closed for user cyrus	E101	session closed for user <*>
+316	Jun	25	04:04:26	combo	logrotate		ALERT exited abnormally with [1]	E8	ALERT exited abnormally with [1]
+317	Jun	25	04:10:34	combo	su(pam_unix)	30934	session opened for user news by (uid=0)	E102	session opened for user <*> by (uid=<*>)
+318	Jun	25	04:10:35	combo	su(pam_unix)	30934	session closed for user news	E101	session closed for user <*>
+319	Jun	25	04:41:49	combo	sshd(pam_unix)	31031	check pass; user unknown	E27	check pass; user unknown
+320	Jun	25	04:41:49	combo	sshd(pam_unix)	31031	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=massive.merukuru.org	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+321	Jun	25	04:41:49	combo	sshd(pam_unix)	31035	check pass; user unknown	E27	check pass; user unknown
+322	Jun	25	04:41:49	combo	sshd(pam_unix)	31035	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=massive.merukuru.org	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+323	Jun	25	04:41:49	combo	sshd(pam_unix)	31034	check pass; user unknown	E27	check pass; user unknown
+324	Jun	25	04:41:49	combo	sshd(pam_unix)	31034	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=massive.merukuru.org	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+325	Jun	25	04:41:49	combo	sshd(pam_unix)	31036	check pass; user unknown	E27	check pass; user unknown
+326	Jun	25	04:41:49	combo	sshd(pam_unix)	31036	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=massive.merukuru.org	E16	authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<*>
+327	Jun	25	04:41:51	combo	sshd(pam_unix)	31025	check pass; user unknown	E27	check pass; user unknown
+ 
+

@@ -1,0 +1,9 @@
+2024-01-15 10:23:45 INFO Server started on port 8080
+2024-01-15 10:24:12 ERROR Failed to connect to database
+2024-01-15 10:24:15 INFO Retrying connection...
+2024-01-15 10:24:17 INFO Successfully connected to database
+2024-01-15 10:25:33 WARNING High memory usage: 85%
+2024-01-15 10:26:41 ERROR Timeout on API request to /users
+2024-01-15 10:27:19 INFO Request completed: GET /products 200 OK
+2024-01-15 10:28:05 ERROR Invalid authentication token
+2024-01-15 10:29:12 INFO User login: user@example.com
